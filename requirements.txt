@@ -23,7 +23,7 @@ mlflow==2.3.1          # End-to-end ML lifecycle tracking, including experiment 
 # ---------------------------------------------
 # ✅ TESTING
 # ---------------------------------------------
-pytest==7.3.1          # Python testing framework — great for writing unit tests for ML pipelines, data validation, etc.
+pytest==9.0.3          # Python testing framework — great for writing unit tests for ML pipelines, data validation, etc.
 
 # ---------------------------------------------
 # ⚡ API DEVELOPMENT (FOR MODEL SERVING)
